@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "solid_test_task.solid_test_task"
+    namespace = "com.example.solid_test_task"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -21,7 +21,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "solid_test_task.solid_test_task"
+        applicationId = "com.example.solid_test_task"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
